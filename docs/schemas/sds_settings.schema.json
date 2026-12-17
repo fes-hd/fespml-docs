@@ -193,6 +193,10 @@
                 "required": ["name", "dbtype", "file"]
             },
             "format": "table"
+        },
+        "extra": {
+            "type": "object",
+            "description": "Extra data"
         }
     },
     "required": ["assyAnciPaths", "assyFrmwPaths", "specAnci", "specJoin", "mtoGroupMode"],
