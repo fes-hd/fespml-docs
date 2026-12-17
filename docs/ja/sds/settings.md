@@ -203,6 +203,8 @@ SDSが SUPPO を作成する ZONE を決定するために使用される VOLM �
 
 **SDS Draw** フォームに表示するユーザー定義のコンテキストメニュー項目を設定します。
 
+![Draw form context menu](_images/settings_draw_menu_items.png)
+
 **プロパティ:**
 
 - `displayName` - メニュー項目の表示名。
