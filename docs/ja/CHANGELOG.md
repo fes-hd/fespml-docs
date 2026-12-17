@@ -1,5 +1,11 @@
 # 変更履歴
 
+## 3.4.0 (2026-12-17)
+
+- `sds_settings.json` に [drawMenuItems](sds/settings.md#drawmenuitems) プロパティを追加しました。
+- `sds_settings.json` から `drawPublishPath` プロパティを削除しました。
+- Draw Option File から `plotStyle` プロパティを削除しました。
+
 ## 3.3.0 (2026-09-25)
 
 - **Support Editor** フォームにオフセットボタンを追加しました。

@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.4.0 (2026-12-17)
+
+- Added [drawMenuItems](sds/settings.md#drawmenuitems) property to `sds_settings.json`.
+- Removed `drawPublishPath` property from `sds_settings.json`.
+- Removed `plotStyle` property from the Draw Option File.
+
 ## 3.3.0 (2026-09-25)
 
 - Added offset buttons to the **Support Editor** form.
