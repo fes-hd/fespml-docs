@@ -199,17 +199,39 @@ Default draw option file path for new entries in the **SDS Draw** form.
 "drawDefaultOpt": "%pmllib%\\sds\\drawopts\\support_drawing_a3.json"
 ```
 
-### drawPublishPath
+### drawMenuItems
 
-Path to the directory where support drawings are published as PDF files.
+User defined context menu items in the **SDS Draw** form.
+
+![Draw form context menu](_images/settings_draw_menu_items.png)
+
+**Properties:**
+
+- `displayName` - Display name of the menu item.
+- `callback` - PML expression that is a callback on click the menu item.
 
 **Example:**
 
 ```json
-"drawPublishPath": "%userprofile%\\sds_publish"
+"drawMenuItems": [
+  {
+    "displayName": "Open Publish Folder",
+    "callback": "syscom 'start \"\" \"%userprofile%\\sds_publish\"'"
+  },
+  {
+    "displayName": "Publish as PDF",
+    "callback": "!this.PublishPdfSelected('%userprofile%\\sds_publish', '/FES-Monochrome')"
+  },
+  {
+    "displayName": "Publish as DWG",
+    "callback": "!this.PublishDwgSelected('%userprofile%\\sds_publish')"
+  },
+  {
+    "displayName": "Publish MTO",
+    "callback": "!this.PublishMtoSelected('%userprofile%\\sds_publish')"
+  }
+]
 ```
-
-This means SDS publishes drawings to the `sds_publish` folder under the user's profile directory.
 
 ### mtoGroupMode
 

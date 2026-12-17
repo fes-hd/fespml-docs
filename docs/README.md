@@ -1,20 +1,22 @@
-# FES PML Macro Documentation
+# FES PML Library Documentation
 
 ## Getting Started
 
 ### Requirements
 
-**AVEVA E3D Design 3.1.10 or later / 4.3.0 (UE 4.0.0) or later** is recommended for using the macros.
+**AVEVA E3D Design 3.1.10 or later / 4.3.0 (UE 4.0.0) or later** is recommended for using the PML library.
 
 ### Installation
 
-To set up the macros, follow these steps:
+To set up the PML library, follow these steps:
 
-1. Download the latest version from the [Releases](https://auth.fes-hd.jp/releases) page (login required).
-2. Extract the contents of the ZIP file.
-3. Set the `PMLLIB` environment variable to the path of the `pmllib` directory within the extracted folder.
-4. Set the `CAF_UIC_PATH` environment variable to the path of the `cafuic` directory within the extracted folder.
+1. Download the PML library ZIP file from the [Releases](https://auth.fes-hd.jp/releases) page (login required).
+2. Extract the ZIP file to a directory of your choice.
+3. Open the `custom_evars.bat` file in a text editor.
+4. Add the path to the `pmllib` directory to the `PMLLIB` environment variable.
+5. Add the path to the `cafuic` directory to the `CAF_UIC_PATH` environment variable.
+6. Save the changes and launch **E3D Design**.
 
 ### Authentication
 
-To use the macros, you must configure an access token on your PC. For more details, see the [PMLAuth](https://auth.fes-hd.jp) license authentication server page (login required).
+To use the PML macros, you must have an assigned license. For more details, see the [FES PMLAuth Server](https://auth.fes-hd.jp) license authentication server page (login required).

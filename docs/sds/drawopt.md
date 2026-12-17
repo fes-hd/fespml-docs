@@ -18,16 +18,6 @@ Template DRWG Ref. When SDS generates a support drawing from scratch or regenera
 "templateDrwg": "/FES/DRA/PRJ/TMP/SUPPO/A3"
 ```
 
-### plotStyle
-
-PLTSTY Ref used when exporting a support drawing to PDF. SDS uses this plot style for PDF output.
-
-**Example:**
-
-```json
-"plotStyle": "/FES-Monochrome"
-```
-
 ### drawProcedures
 
 PML command list used to generate or update a support drawing. SDS runs the commands **from top to bottom**.

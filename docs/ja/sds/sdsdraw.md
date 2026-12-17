@@ -22,17 +22,21 @@
 
 図面が既に存在する場合は最初にそれを削除し、選択した図面を再生成します。
 
+### Open Publish Folder
+
+パブリッシュフォルダを開きます。
+
 ### Publish as PDF
 
-選択した図面を、設定ファイル（Configuration File）の[drawPublishPath](settings.md#drawpublishpath)で指定されたフォルダにPDFファイルとしてエクスポートします。
+選択した図面をPDFファイルとしてエクスポートします。
 
 ### Publish as DWG
 
-選択した図面を、設定ファイル（Configuration File）の[drawPublishPath](settings.md#drawpublishpath)で指定されたフォルダにDWGファイルとしてエクスポートします。
+選択した図面をDWGファイルとしてエクスポートします。
 
 ### Publish MTO
 
-選択したサポートのMTO（材料集計）テーブルをCSVファイルとして、設定ファイルの[drawPublishPath](settings.md#drawpublishpath)で指定されたフォルダにエクスポートします。
+選択したサポートのMTO（材料集計）テーブルをCSVファイルとしてエクスポートします。
 
 ### Activate
 
@@ -57,10 +61,6 @@ Excel（.xlsx）ファイルからリストにデータをインポートしま�
 ### Export
 
 リストをExcel（.xlsx）ファイルにエクスポートします。
-
-### Open Publish Path
-
-設定ファイル（Configuration File）の[drawPublishPath](settings.md#drawpublishpath)で指定されたフォルダを開きます。
 
 ### Quit
 

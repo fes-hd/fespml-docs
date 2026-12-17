@@ -85,10 +85,42 @@
             "description": "Default option file path for new entries in the SDS Draw form",
             "default": "%pmllib%\\sds\\drawopts\\support_drawing_a3.json"
         },
-        "drawPublishPath": {
-            "type": "string",
-            "description": "Path to the directory where support drawings are published as PDF files",
-            "default": "%userprofile%\\sds_publish"
+        "drawMenuItems": {
+            "type": "array",
+            "description": "User defined context menu items in the SDS Draw form",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "displayName": {
+                        "type": "string",
+                        "description": "Display name of the item"
+                    },
+                    "callback": {
+                        "type": "string",
+                        "description": "Callback command on click the item"
+                    }
+                },
+                "required": ["displayName", "callback"]
+            },
+            "default": [
+                {
+                    "displayName": "Open Publish Folder",
+                    "callback": "syscom 'start \"\" \"%userprofile%\\sds_publish\"'"
+                },
+                {
+                    "displayName": "Publish as PDF",
+                    "callback": "!this.PublishPdfSelected('%userprofile%\\sds_publish', '/FES-Monochrome')"
+                },
+                {
+                    "displayName": "Publish as DWG",
+                    "callback": "!this.PublishDwgSelected('%userprofile%\\sds_publish')"
+                },
+                {
+                    "displayName": "Publish MTO",
+                    "callback": "!this.PublishMtoSelected('%userprofile%\\sds_publish')"
+                }
+            ],
+            "format": "table"
         },
         "mtoGroupMode": {
             "type": "string",
@@ -163,14 +195,7 @@
             "format": "table"
         }
     },
-    "required": [
-        "assyAnciPaths",
-        "assyFrmwPaths",
-        "specAnci",
-        "specJoin",
-        "drawPublishPath",
-        "mtoGroupMode"
-    ],
+    "required": ["assyAnciPaths", "assyFrmwPaths", "specAnci", "specJoin", "mtoGroupMode"],
     "defaultProperties": [
         "$schema",
         "assyAnciPaths",
@@ -181,7 +206,7 @@
         "drawDefaultRegi",
         "drawDefaultLiby",
         "drawDefaultOpt",
-        "drawPublishPath",
+        "drawMenuItems",
         "mtoGroupMode",
         "mtoItemDefs",
         "datalDefs"

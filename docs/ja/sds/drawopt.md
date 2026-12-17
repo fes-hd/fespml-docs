@@ -18,16 +18,6 @@
 "templateDrwg": "/FES/DRA/PRJ/TMP/SUPPO/A3"
 ```
 
-### plotStyle
-
-サポート図面をPDFにエクスポートする際に使用されるPLTSTY Ref。SDSはPDF出力にこのプロットスタイルを使用します。
-
-**例:**
-
-```json
-"plotStyle": "/FES-Monochrome"
-```
-
 ### drawProcedures
 
 サポート図面を生成または更新するために使用されるPMLコマンドリスト。SDSはコマンドを **上から順に** 実行します。

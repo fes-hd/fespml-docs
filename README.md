@@ -1,6 +1,6 @@
 # fespml-docs
 
-FES PML macro documentation powered by [docsify](https://docsify.js.org/)
+FES PML library documentation, powered by [docsify](https://docsify.js.org/)
 
 ## License
 

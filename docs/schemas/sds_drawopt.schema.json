@@ -13,11 +13,6 @@
             "description": "Template DRWG Ref",
             "default": "/FES/DRA/PRJ/TMP/SUPPO/A3"
         },
-        "plotStyle": {
-            "type": "string",
-            "description": "PLTSTY Ref used when exporting a support drawing to PDF",
-            "default": "/FES-Monochrome"
-        },
         "drawProcedures": {
             "type": "array",
             "description": "PML commands for generating a support drawing",
@@ -244,7 +239,6 @@
     "defaultProperties": [
         "$schema",
         "templateDrwg",
-        "plotStyle",
         "drawProcedures",
         "mtoNoteName",
         "mtoSheetPos",

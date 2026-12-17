@@ -199,17 +199,37 @@ SDSが SUPPO を作成する ZONE を決定するために使用される VOLM �
 "drawDefaultOpt": "%pmllib%\\sds\\drawopts\\support_drawing_a3.json"
 ```
 
-### drawPublishPath
+### drawMenuItems
 
-サポート図面が PDF ファイルとして出力（publish）されるディレクトリのパス。
+**SDS Draw** フォームに表示するユーザー定義のコンテキストメニュー項目を設定します。
+
+**プロパティ:**
+
+- `displayName` - メニュー項目の表示名。
+- `callback` - メニュー項目がクリックされたときに実行されるPML式。
 
 **例:**
 
 ```json
-"drawPublishPath": "%userprofile%\\sds_publish"
+"drawMenuItems": [
+  {
+    "displayName": "Open Publish Folder",
+    "callback": "syscom 'start \"\" \"%userprofile%\\sds_publish\"'"
+  },
+  {
+    "displayName": "Publish as PDF",
+    "callback": "!this.PublishPdfSelected('%userprofile%\\sds_publish', '/FES-Monochrome')"
+  },
+  {
+    "displayName": "Publish as DWG",
+    "callback": "!this.PublishDwgSelected('%userprofile%\\sds_publish')"
+  },
+  {
+    "displayName": "Publish MTO",
+    "callback": "!this.PublishMtoSelected('%userprofile%\\sds_publish')"
+  }
+]
 ```
-
-これは、SDSがユーザーのプロファイルディレクトリ配下の `sds_publish` フォルダに図面を出力することを意味します。
 
 ### mtoGroupMode
 
