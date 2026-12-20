@@ -10,7 +10,7 @@
 
 To set up the PML library, follow these steps:
 
-1. Download the PML library ZIP file from the [Releases](https://auth.fes-hd.jp/releases) page (login required).
+1. Download the PML library ZIP file from the [Releases](https://pmlauth.fes-hd.jp/web/releases) page (login required).
 2. Extract the ZIP file to a directory of your choice.
 3. Open the `custom_evars.bat` file in a text editor.
 4. Add the path to the `pmllib` directory to the `PMLLIB` environment variable.
@@ -19,4 +19,4 @@ To set up the PML library, follow these steps:
 
 ### Authentication
 
-To use the PML macros, you must have an assigned license. For more details, see the [FES PMLAuth Server](https://auth.fes-hd.jp) license authentication server page (login required).
+To use the PML macros, you must have an assigned license. For more details, see the [FES PMLAuth Server](https://pmlauth.fes-hd.jp/web) license authentication server page (login required).
